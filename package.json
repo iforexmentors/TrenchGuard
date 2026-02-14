@@ -1,0 +1,8 @@
+{
+  "name": "trench-mvp",
+  "type": "module",
+  "scripts": {
+    "start": "tsx monitor.ts"
+  },
+  ...
+}
